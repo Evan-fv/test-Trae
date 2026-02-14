@@ -4,6 +4,11 @@
   padding: 2rem;
   text-align: center;
 }
+.test{
+  width: 100px;
+  height: 100px;
+  background-color: red;
+}
 
 .logo {
   height: 6em;
